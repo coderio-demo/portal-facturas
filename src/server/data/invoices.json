@@ -1,0 +1,2882 @@
+[
+ {
+  "id": "F-2025-0001",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-04-15",
+  "dueDate": "2025-05-15",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0002",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-06-18",
+  "dueDate": "2025-07-03",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0003",
+  "customer": "Hotel Mirador",
+  "issuedAt": "2025-04-16",
+  "dueDate": "2025-05-16",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 2400
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0004",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-04-29",
+  "dueDate": "2025-05-29",
+  "amount": 3600,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 3600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0005",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-04-22",
+  "dueDate": "2025-05-22",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0006",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-06-27",
+  "dueDate": "2025-07-27",
+  "amount": 750,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0007",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-06-19",
+  "dueDate": "2025-07-04",
+  "amount": 960,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 4,
+    "unitPrice": 240
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0008",
+  "customer": "Imprenta Central",
+  "issuedAt": "2025-04-02",
+  "dueDate": "2025-04-17",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0009",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-04-03",
+  "dueDate": "2025-05-03",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0010",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-05-15",
+  "dueDate": "2025-06-29",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0011",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-03-20",
+  "dueDate": "2025-04-04",
+  "amount": 3600,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 3600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0012",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-04-07",
+  "dueDate": "2025-05-22",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0013",
+  "customer": "Hotel Mirador",
+  "issuedAt": "2025-06-19",
+  "dueDate": "2025-07-19",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0014",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-04-30",
+  "dueDate": "2025-05-15",
+  "amount": 3600,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 900
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0015",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-04-11",
+  "dueDate": "2025-05-11",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0016",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-04-02",
+  "dueDate": "2025-05-02",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0017",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-05-21",
+  "dueDate": "2025-07-05",
+  "amount": 480,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0018",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-05-06",
+  "dueDate": "2025-05-21",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0019",
+  "customer": "Bahia Consultores",
+  "issuedAt": "2025-05-28",
+  "dueDate": "2025-06-12",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0020",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-04-30",
+  "dueDate": "2025-05-30",
+  "amount": 3600,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 900
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0021",
+  "customer": "Delta Agroindustrial",
+  "issuedAt": "2025-04-11",
+  "dueDate": "2025-05-11",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0022",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-03-20",
+  "dueDate": "2025-04-19",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0023",
+  "customer": "Hotel Mirador",
+  "issuedAt": "2025-05-06",
+  "dueDate": "2025-06-05",
+  "amount": 3600,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 3600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0024",
+  "customer": "Delta Agroindustrial",
+  "issuedAt": "2025-03-27",
+  "dueDate": "2025-04-26",
+  "amount": 480,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0025",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-04-24",
+  "dueDate": "2025-05-09",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "cancelled",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0026",
+  "customer": "Grupo Meridiano",
+  "issuedAt": "2025-05-07",
+  "dueDate": "2025-06-21",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "cancelled",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0027",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-05-13",
+  "dueDate": "2025-05-28",
+  "amount": 3600,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 3600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0028",
+  "customer": "Aurora Logistica",
+  "issuedAt": "2025-06-26",
+  "dueDate": "2025-07-26",
+  "amount": 480,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0029",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-03-13",
+  "dueDate": "2025-04-27",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0030",
+  "customer": "Delta Agroindustrial",
+  "issuedAt": "2025-06-18",
+  "dueDate": "2025-07-18",
+  "amount": 480,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0031",
+  "customer": "Grupo Meridiano",
+  "issuedAt": "2025-05-13",
+  "dueDate": "2025-06-27",
+  "amount": 750,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0032",
+  "customer": "Aurora Logistica",
+  "issuedAt": "2025-06-19",
+  "dueDate": "2025-07-19",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 2400
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0033",
+  "customer": "Bahia Consultores",
+  "issuedAt": "2025-04-02",
+  "dueDate": "2025-04-17",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0034",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-04-15",
+  "dueDate": "2025-05-15",
+  "amount": 750,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0035",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-05-27",
+  "dueDate": "2025-07-11",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0036",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-04-02",
+  "dueDate": "2025-05-02",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 2400
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0037",
+  "customer": "Delta Agroindustrial",
+  "issuedAt": "2025-05-27",
+  "dueDate": "2025-06-26",
+  "amount": 750,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0038",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-04-30",
+  "dueDate": "2025-06-14",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0039",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-06-25",
+  "dueDate": "2025-08-09",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0040",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-04-11",
+  "dueDate": "2025-05-26",
+  "amount": 960,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 4,
+    "unitPrice": 240
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0041",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-04-03",
+  "dueDate": "2025-05-18",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0042",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-05-23",
+  "dueDate": "2025-06-22",
+  "amount": 480,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0043",
+  "customer": "Grupo Meridiano",
+  "issuedAt": "2025-06-27",
+  "dueDate": "2025-08-11",
+  "amount": 3600,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 900
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0044",
+  "customer": "Aurora Logistica",
+  "issuedAt": "2025-04-29",
+  "dueDate": "2025-05-29",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 2400
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0045",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-06-18",
+  "dueDate": "2025-08-02",
+  "amount": 480,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0046",
+  "customer": "Imprenta Central",
+  "issuedAt": "2025-04-11",
+  "dueDate": "2025-04-26",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0047",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-04-07",
+  "dueDate": "2025-05-07",
+  "amount": 3600,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 4,
+    "unitPrice": 900
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0048",
+  "customer": "Grupo Meridiano",
+  "issuedAt": "2025-03-13",
+  "dueDate": "2025-04-27",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0049",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-06-26",
+  "dueDate": "2025-08-10",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 2400
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0050",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-04-15",
+  "dueDate": "2025-05-15",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0051",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-03-26",
+  "dueDate": "2025-04-25",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0052",
+  "customer": "Hotel Mirador",
+  "issuedAt": "2025-04-29",
+  "dueDate": "2025-05-29",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0053",
+  "customer": "Bahia Consultores",
+  "issuedAt": "2025-04-02",
+  "dueDate": "2025-04-17",
+  "amount": 3600,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 3600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0054",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-03-13",
+  "dueDate": "2025-04-27",
+  "amount": 750,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0055",
+  "customer": "Bahia Consultores",
+  "issuedAt": "2025-05-13",
+  "dueDate": "2025-05-28",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0056",
+  "customer": "Hotel Mirador",
+  "issuedAt": "2025-04-24",
+  "dueDate": "2025-05-24",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0057",
+  "customer": "Imprenta Central",
+  "issuedAt": "2025-03-20",
+  "dueDate": "2025-04-04",
+  "amount": 960,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 960
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0058",
+  "customer": "Hotel Mirador",
+  "issuedAt": "2025-05-15",
+  "dueDate": "2025-06-14",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0059",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-03-26",
+  "dueDate": "2025-04-25",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0060",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-05-27",
+  "dueDate": "2025-06-11",
+  "amount": 960,
+  "currency": "USD",
+  "status": "cancelled",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 240
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0061",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-06-25",
+  "dueDate": "2025-08-09",
+  "amount": 480,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0062",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-04-25",
+  "dueDate": "2025-06-09",
+  "amount": 3600,
+  "currency": "USD",
+  "status": "cancelled",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 3600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0063",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-06-25",
+  "dueDate": "2025-07-25",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0064",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-05-27",
+  "dueDate": "2025-07-11",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0065",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-04-22",
+  "dueDate": "2025-05-22",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 1,
+    "unitPrice": 2400
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0066",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-05-27",
+  "dueDate": "2025-06-26",
+  "amount": 750,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0067",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-03-27",
+  "dueDate": "2025-04-26",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 2400
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0068",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-04-11",
+  "dueDate": "2025-05-26",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0069",
+  "customer": "Aurora Logistica",
+  "issuedAt": "2025-04-24",
+  "dueDate": "2025-05-24",
+  "amount": 3600,
+  "currency": "USD",
+  "status": "cancelled",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 3600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0070",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-04-14",
+  "dueDate": "2025-04-29",
+  "amount": 3600,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 3600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0071",
+  "customer": "Hotel Mirador",
+  "issuedAt": "2025-05-21",
+  "dueDate": "2025-06-20",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0072",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-03-13",
+  "dueDate": "2025-04-12",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0073",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-04-25",
+  "dueDate": "2025-05-25",
+  "amount": 960,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 1,
+    "unitPrice": 960
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0074",
+  "customer": "Hotel Mirador",
+  "issuedAt": "2025-05-28",
+  "dueDate": "2025-06-27",
+  "amount": 480,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0075",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-03-17",
+  "dueDate": "2025-05-01",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0076",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-05-07",
+  "dueDate": "2025-06-06",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0077",
+  "customer": "Bahia Consultores",
+  "issuedAt": "2025-05-28",
+  "dueDate": "2025-06-12",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0078",
+  "customer": "Imprenta Central",
+  "issuedAt": "2025-05-06",
+  "dueDate": "2025-05-21",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0079",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-05-07",
+  "dueDate": "2025-06-06",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0080",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-04-16",
+  "dueDate": "2025-05-31",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0081",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-03-17",
+  "dueDate": "2025-05-01",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0082",
+  "customer": "Hotel Mirador",
+  "issuedAt": "2025-04-25",
+  "dueDate": "2025-05-25",
+  "amount": 480,
+  "currency": "USD",
+  "status": "cancelled",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0083",
+  "customer": "Bahia Consultores",
+  "issuedAt": "2025-06-25",
+  "dueDate": "2025-07-10",
+  "amount": 960,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 960
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0084",
+  "customer": "Hotel Mirador",
+  "issuedAt": "2025-03-17",
+  "dueDate": "2025-04-16",
+  "amount": 480,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0085",
+  "customer": "Bahia Consultores",
+  "issuedAt": "2025-04-16",
+  "dueDate": "2025-05-01",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0086",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-06-19",
+  "dueDate": "2025-07-19",
+  "amount": 750,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0087",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-06-26",
+  "dueDate": "2025-07-26",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 2400
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0088",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-04-24",
+  "dueDate": "2025-05-24",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "cancelled",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0089",
+  "customer": "Imprenta Central",
+  "issuedAt": "2025-05-23",
+  "dueDate": "2025-06-07",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 2400
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0090",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-05-13",
+  "dueDate": "2025-06-12",
+  "amount": 3600,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 3600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0091",
+  "customer": "Imprenta Central",
+  "issuedAt": "2025-06-18",
+  "dueDate": "2025-07-03",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0092",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-04-30",
+  "dueDate": "2025-05-30",
+  "amount": 960,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 960
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0093",
+  "customer": "Delta Agroindustrial",
+  "issuedAt": "2025-06-25",
+  "dueDate": "2025-07-25",
+  "amount": 750,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0094",
+  "customer": "Grupo Meridiano",
+  "issuedAt": "2025-06-26",
+  "dueDate": "2025-08-10",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 2400
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0095",
+  "customer": "Grupo Meridiano",
+  "issuedAt": "2025-04-15",
+  "dueDate": "2025-05-30",
+  "amount": 960,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 960
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0096",
+  "customer": "Bahia Consultores",
+  "issuedAt": "2025-05-06",
+  "dueDate": "2025-05-21",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0097",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-04-07",
+  "dueDate": "2025-05-22",
+  "amount": 960,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 4,
+    "unitPrice": 240
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0098",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-05-28",
+  "dueDate": "2025-07-12",
+  "amount": 750,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0099",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-03-17",
+  "dueDate": "2025-04-16",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0100",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-05-07",
+  "dueDate": "2025-06-21",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0101",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-03-27",
+  "dueDate": "2025-04-26",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0102",
+  "customer": "Grupo Meridiano",
+  "issuedAt": "2025-04-07",
+  "dueDate": "2025-05-22",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0103",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-06-27",
+  "dueDate": "2025-07-27",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0104",
+  "customer": "Hotel Mirador",
+  "issuedAt": "2025-04-03",
+  "dueDate": "2025-05-03",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0105",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-04-14",
+  "dueDate": "2025-04-29",
+  "amount": 750,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0106",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-03-26",
+  "dueDate": "2025-05-10",
+  "amount": 750,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0107",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-05-23",
+  "dueDate": "2025-06-22",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0108",
+  "customer": "Delta Agroindustrial",
+  "issuedAt": "2025-04-30",
+  "dueDate": "2025-05-30",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0109",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-04-25",
+  "dueDate": "2025-05-10",
+  "amount": 750,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0110",
+  "customer": "Delta Agroindustrial",
+  "issuedAt": "2025-05-15",
+  "dueDate": "2025-06-14",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0111",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-04-29",
+  "dueDate": "2025-05-29",
+  "amount": 480,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0112",
+  "customer": "Grupo Meridiano",
+  "issuedAt": "2025-04-07",
+  "dueDate": "2025-05-22",
+  "amount": 750,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0113",
+  "customer": "Grupo Meridiano",
+  "issuedAt": "2025-05-23",
+  "dueDate": "2025-07-07",
+  "amount": 480,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0114",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-06-27",
+  "dueDate": "2025-07-27",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0115",
+  "customer": "Bahia Consultores",
+  "issuedAt": "2025-04-14",
+  "dueDate": "2025-04-29",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0116",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-05-21",
+  "dueDate": "2025-06-20",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0117",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-04-16",
+  "dueDate": "2025-05-01",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0118",
+  "customer": "Bahia Consultores",
+  "issuedAt": "2025-05-15",
+  "dueDate": "2025-05-30",
+  "amount": 960,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 960
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0119",
+  "customer": "Hotel Mirador",
+  "issuedAt": "2025-03-13",
+  "dueDate": "2025-04-12",
+  "amount": 960,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 4,
+    "unitPrice": 240
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0120",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-04-03",
+  "dueDate": "2025-05-03",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0121",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-05-23",
+  "dueDate": "2025-06-22",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0122",
+  "customer": "Aurora Logistica",
+  "issuedAt": "2025-04-14",
+  "dueDate": "2025-05-14",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0123",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-04-30",
+  "dueDate": "2025-06-14",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0124",
+  "customer": "Aurora Logistica",
+  "issuedAt": "2025-04-14",
+  "dueDate": "2025-05-14",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0125",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-04-24",
+  "dueDate": "2025-06-08",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0126",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-05-21",
+  "dueDate": "2025-06-20",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0127",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-04-22",
+  "dueDate": "2025-05-22",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0128",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-03-27",
+  "dueDate": "2025-05-11",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0129",
+  "customer": "Imprenta Central",
+  "issuedAt": "2025-03-26",
+  "dueDate": "2025-04-10",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0130",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-03-13",
+  "dueDate": "2025-04-12",
+  "amount": 480,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0131",
+  "customer": "Delta Agroindustrial",
+  "issuedAt": "2025-03-27",
+  "dueDate": "2025-04-26",
+  "amount": 750,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0132",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-06-27",
+  "dueDate": "2025-07-27",
+  "amount": 3600,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 4,
+    "unitPrice": 900
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0133",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-04-24",
+  "dueDate": "2025-05-09",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0134",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-05-15",
+  "dueDate": "2025-06-14",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 2400
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0135",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-03-17",
+  "dueDate": "2025-04-16",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0136",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-05-07",
+  "dueDate": "2025-06-06",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "cancelled",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0137",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-04-22",
+  "dueDate": "2025-05-22",
+  "amount": 480,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0138",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-05-28",
+  "dueDate": "2025-07-12",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0139",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-05-06",
+  "dueDate": "2025-06-20",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0140",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-04-25",
+  "dueDate": "2025-06-09",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0141",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-03-20",
+  "dueDate": "2025-04-04",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0142",
+  "customer": "Aurora Logistica",
+  "issuedAt": "2025-04-07",
+  "dueDate": "2025-05-07",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0143",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-05-13",
+  "dueDate": "2025-06-27",
+  "amount": 750,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0144",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-04-16",
+  "dueDate": "2025-05-16",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0145",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-03-26",
+  "dueDate": "2025-05-10",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0146",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-05-21",
+  "dueDate": "2025-06-05",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0147",
+  "customer": "Hotel Mirador",
+  "issuedAt": "2025-04-25",
+  "dueDate": "2025-05-25",
+  "amount": 750,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0148",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-03-26",
+  "dueDate": "2025-04-25",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 2400
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0149",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-04-03",
+  "dueDate": "2025-05-03",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0150",
+  "customer": "Delta Agroindustrial",
+  "issuedAt": "2025-05-06",
+  "dueDate": "2025-06-05",
+  "amount": 750,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0151",
+  "customer": "Imprenta Central",
+  "issuedAt": "2025-06-26",
+  "dueDate": "2025-07-11",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "cancelled",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0152",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-05-13",
+  "dueDate": "2025-06-12",
+  "amount": 480,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0153",
+  "customer": "Delta Agroindustrial",
+  "issuedAt": "2025-05-23",
+  "dueDate": "2025-06-22",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "cancelled",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0154",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-06-19",
+  "dueDate": "2025-07-19",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0155",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-04-03",
+  "dueDate": "2025-05-03",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0156",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-04-15",
+  "dueDate": "2025-05-30",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0157",
+  "customer": "Bahia Consultores",
+  "issuedAt": "2025-04-11",
+  "dueDate": "2025-04-26",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0158",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-05-28",
+  "dueDate": "2025-07-12",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0159",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-06-27",
+  "dueDate": "2025-07-27",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0160",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-04-02",
+  "dueDate": "2025-05-17",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0161",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-04-15",
+  "dueDate": "2025-05-30",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "cancelled",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 2400
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0162",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-05-21",
+  "dueDate": "2025-07-05",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0163",
+  "customer": "Grupo Meridiano",
+  "issuedAt": "2025-04-29",
+  "dueDate": "2025-06-13",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0164",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-05-27",
+  "dueDate": "2025-06-26",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 2400
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0165",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-06-18",
+  "dueDate": "2025-07-03",
+  "amount": 2400,
+  "currency": "USD",
+  "status": "cancelled",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 4,
+    "unitPrice": 600
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0166",
+  "customer": "Imprenta Central",
+  "issuedAt": "2025-06-25",
+  "dueDate": "2025-07-10",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0167",
+  "customer": "Estudio Faro",
+  "issuedAt": "2025-06-19",
+  "dueDate": "2025-07-04",
+  "amount": 750,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0168",
+  "customer": "Kiosco Digital",
+  "issuedAt": "2025-04-29",
+  "dueDate": "2025-06-13",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 4,
+    "unitPrice": 300
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0169",
+  "customer": "Juguetes Arcoiris",
+  "issuedAt": "2025-04-22",
+  "dueDate": "2025-05-22",
+  "amount": 960,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 960
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0170",
+  "customer": "Hotel Mirador",
+  "issuedAt": "2025-04-16",
+  "dueDate": "2025-05-16",
+  "amount": 480,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0171",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-03-27",
+  "dueDate": "2025-04-26",
+  "amount": 480,
+  "currency": "USD",
+  "status": "cancelled",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0172",
+  "customer": "Bahia Consultores",
+  "issuedAt": "2025-04-14",
+  "dueDate": "2025-04-29",
+  "amount": 1200,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Hospedaje de sitio",
+    "quantity": 1,
+    "unitPrice": 1200
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0173",
+  "customer": "Aurora Logistica",
+  "issuedAt": "2025-03-20",
+  "dueDate": "2025-04-19",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0174",
+  "customer": "Imprenta Central",
+  "issuedAt": "2025-06-18",
+  "dueDate": "2025-07-03",
+  "amount": 960,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 1,
+    "unitPrice": 960
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0175",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-03-20",
+  "dueDate": "2025-04-19",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Soporte mensual",
+    "quantity": 4,
+    "unitPrice": 120
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0176",
+  "customer": "Cobre y Asociados",
+  "issuedAt": "2025-03-17",
+  "dueDate": "2025-05-01",
+  "amount": 480,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0177",
+  "customer": "Aurora Logistica",
+  "issuedAt": "2025-05-15",
+  "dueDate": "2025-06-14",
+  "amount": 480,
+  "currency": "USD",
+  "status": "paid",
+  "items": [
+   {
+    "description": "Mantenimiento de equipos",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0178",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-05-07",
+  "dueDate": "2025-06-06",
+  "amount": 960,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Consultoria tecnica",
+    "quantity": 1,
+    "unitPrice": 960
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0179",
+  "customer": "Ferreteria del Norte",
+  "issuedAt": "2025-04-22",
+  "dueDate": "2025-05-22",
+  "amount": 750,
+  "currency": "USD",
+  "status": "overdue",
+  "items": [
+   {
+    "description": "Capacitacion",
+    "quantity": 1,
+    "unitPrice": 750
+   }
+  ]
+ },
+ {
+  "id": "F-2025-0180",
+  "customer": "Laboratorios Sol",
+  "issuedAt": "2025-06-26",
+  "dueDate": "2025-07-26",
+  "amount": 480,
+  "currency": "USD",
+  "status": "pending",
+  "items": [
+   {
+    "description": "Licencia anual",
+    "quantity": 1,
+    "unitPrice": 480
+   }
+  ]
+ }
+]
