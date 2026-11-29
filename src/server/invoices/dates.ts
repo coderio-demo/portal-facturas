@@ -14,7 +14,7 @@ export function isDayString(value: string): boolean {
 export function rangeBounds(from?: string, to?: string): RangeBounds {
   return {
     since: from ? parseDay(from) : Number.NEGATIVE_INFINITY,
-    until: to ? parseDay(to) : Number.POSITIVE_INFINITY,
+    until: to ? parseDay(to) + 24 * 60 * 60 * 1000 : Number.POSITIVE_INFINITY,
   };
 }
 
