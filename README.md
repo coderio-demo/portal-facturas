@@ -34,6 +34,8 @@ La API escucha en `http://localhost:3001` y la interfaz en `http://localhost:517
 - `GET /api/invoices/export.csv?status=&from=&to=&q=` descarga en CSV.
 - `GET /api/invoices/:id` detalle de una factura.
 
+El listado aplica todos los filtros antes de calcular el total y paginar, en orden de emisión descendente. Los límites `from` y `to` incluyen ambos días en UTC; un filtro sin coincidencias devuelve `items=[]`, `total=0` y `totalPages=1`. La exportación CSV aplica los mismos filtros y orden que el listado, sin limitarse a una página, y sus filas de datos corresponden al total del listado.
+
 ## Estructura
 
 - `src/shared/` tipos compartidos.
