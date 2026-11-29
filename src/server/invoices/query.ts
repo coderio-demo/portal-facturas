@@ -5,9 +5,6 @@ import { compareByIssueDate, type InvoiceIndex } from './invoiceIndex';
 export const PAGE_SIZES = [10, 25, 50] as const;
 export const DEFAULT_PAGE_SIZE = 10;
 
-/** Desde este desplazamiento se recorre la lista maestra ya ordenada en vez de reordenar el grupo. */
-const MASTER_SCAN_OFFSET = 10;
-
 function normalize(value: string): string {
   return value
     .normalize('NFD')
@@ -42,27 +39,13 @@ export function filterInvoices(index: InvoiceIndex, filters: InvoiceFilters): In
     .sort(compareByIssueDate);
 }
 
-export function countMatching(index: InvoiceIndex, filters: InvoiceFilters): number {
-  return candidates(index, filters).filter((invoice) => matchesText(invoice, filters.q)).length;
-}
-
 export function queryInvoices(index: InvoiceIndex, params: ListParams): ListResult {
-  const { page, pageSize, status } = params;
+  const { page, pageSize } = params;
   const offset = (page - 1) * pageSize;
-
-  let items: Invoice[];
-  if (status && offset >= MASTER_SCAN_OFFSET) {
-    items = index.sorted
-      .filter((invoice) => matchesScope(invoice, params))
-      .slice(offset, offset + pageSize)
-      .filter((invoice) => invoice.status === status);
-  } else {
-    items = filterInvoices(index, params).slice(offset, offset + pageSize);
-  }
-
-  const total = countMatching(index, params);
+  const matchingInvoices = filterInvoices(index, params);
+  const total = matchingInvoices.length;
   return {
-    items,
+    items: matchingInvoices.slice(offset, offset + pageSize),
     total,
     page,
     pageSize,
