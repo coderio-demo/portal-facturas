@@ -1,6 +1,6 @@
 ## 1. Límites del rango de emisión
 
-- [ ] 1.1 Actualizar `src/server/invoices/dates.ts` para que `from` incluya el inicio de ese día y `to` incluya todo el día UTC mediante el inicio del día siguiente como límite exclusivo, sin cambiar la validación del formato; cubrir `tests/dates.test.ts` y `tests/api.test.ts` con facturas del 31 de marzo, 1, 15 y 30 de abril y 1 de mayo, comprobando que `GET /api/invoices?from=2025-04-01&to=2025-04-30` incluye solo las del 1, 15 y 30 de abril. Las pruebas de API usan el arnés HTTP existente de `tests/api.test.ts`, que importa y levanta `createApp` y solicita el endpoint por HTTP; `npm test`, `npm run build` y `npm run lint` pasan.
+- [x] 1.1 Actualizar `src/server/invoices/dates.ts` para que `from` incluya el inicio de ese día y `to` incluya todo el día UTC mediante el inicio del día siguiente como límite exclusivo, sin cambiar la validación del formato; cubrir `tests/dates.test.ts` y `tests/api.test.ts` con facturas del 31 de marzo, 1, 15 y 30 de abril y 1 de mayo, comprobando que `GET /api/invoices?from=2025-04-01&to=2025-04-30` incluye solo las del 1, 15 y 30 de abril. Las pruebas de API usan el arnés HTTP existente de `tests/api.test.ts`, que importa y levanta `createApp` y solicita el endpoint por HTTP; `npm test`, `npm run build` y `npm run lint` pasan.
 
 ## 2. Selección paginada y exportación CSV
 
