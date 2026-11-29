@@ -1,3 +1,7 @@
+## Purpose
+
+Permite consultar y exportar facturas con filtros y límites de fecha coherentes, manteniendo resultados completos y sin duplicados entre páginas.
+
 ## ADDED Requirements
 
 ### Requirement: Resultados filtrados y paginados de forma consistente
